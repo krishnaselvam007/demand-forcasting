@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# JetBrains IDE settings
+.idea/
+
+# Generated artifacts
+data/*.csv
+models/*.joblib
+
